@@ -1,7 +1,7 @@
 
 # 👋 Hi, I'm Gastón Giorgio
 
-### Full Stack Developer | Backend-Focused
+### Full Stack Developer
 
 🎓 Software Development Student @ UTN  
 📍 Mendoza, Argentina 🇦🇷  
